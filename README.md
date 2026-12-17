@@ -6,9 +6,21 @@ I'm a geographer and urban planner in Lagos. I use satellite imagery, climate da
 
 **Specialties:** Remote sensing · Land-cover change · Urban flood risk · Gully erosion susceptibility · Infrastructure access analysis · Climate risk for energy supply chains · Spatial planning
 
+**Try my work (Lagos wetland study):**
+
+| | |
+|---|---|
+| 🗺️ Interactive web map | [geoalbertx.github.io/lagos-wetland-reclamation](https://geoalbertx.github.io/lagos-wetland-reclamation/) |
+| 🛰️ Earth Engine App (2014 vs 2025 swipe) | [Open the app](https://shining-rampart-514608-s9.projects.earthengine.app/view/lagos-wetland-change) |
+| 📦 Open data (STAC + Cloud-Optimized GeoTIFF) | [Browse in STAC Browser](https://radiantearth.github.io/stac-browser/#/external/geoalbertx.github.io/lagos-wetland-reclamation/stac/catalog.json) |
+| 💻 Reproduce the results in your browser | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GeoAlbertX/lagos-wetland-reclamation/blob/main/notebooks/reproduce_lagos_results.ipynb) |
+| 📄 Preprint | [EarthArXiv 10.31223/X5Z82M](https://doi.org/10.31223/X5Z82M) |
+| 🔖 Code and data archive | [Zenodo 10.5281/zenodo.24658032](https://doi.org/10.5281/zenodo.24658032) |
+| 📖 Story map | [Where did Lagos' wetlands go?](https://storymaps.arcgis.com/stories/ffafbbe317ca40dd8478cdd1a879a65b) |
+
 **Current work:**
 
-- **[Lagos wetland reclamation](https://github.com/GeoAlbertX/lagos-wetland-reclamation)**: Random Forest land-cover maps of Lagos State for 2014 and 2025 in Google Earth Engine (95.5 % and 86.8 % accuracy). About 290 km² became built-up land or sand fill in eleven years, including about 33 km² of wetland and mangrove (first estimates; independent validation next). DOI: [10.5281/zenodo.24658033](https://doi.org/10.5281/zenodo.24658033) · Preprint (EarthArXiv): [10.31223/X5Z82M](https://doi.org/10.31223/X5Z82M)
+- **[Lagos wetland reclamation](https://github.com/GeoAlbertX/lagos-wetland-reclamation)**: Random Forest land-cover maps of Lagos State for 2014 and 2025 in Google Earth Engine (95.5 % and 86.8 % accuracy), cross-checked with Sentinel-2. About 290 km² became built-up land or sand fill in eleven years, including about 33 km² of wetland and mangrove. On converted land a 100 mm storm now sheds about 74 mm of runoff instead of 49 mm; filled wetland warmed about 2.7 °C more than intact wetland; and Sentinel-1 radar shows reclaimed wetland still floods about 4× as often as other new urban land, a result I reproduced independently on the Copernicus Data Space Ecosystem with openEO (3.1×). A small CNN (PyTorch) on Sentinel-2 patches matched Random Forest (83 %) under repeated and spatial cross-validation (all provisional until the stratified validation is finished). Released as a tested Python package, Cloud-Optimized GeoTIFFs with a STAC catalogue, and a Colab notebook. DOI: [10.5281/zenodo.24658032](https://doi.org/10.5281/zenodo.24658032) · Preprint (EarthArXiv): [10.31223/X5Z82M](https://doi.org/10.31223/X5Z82M)
 - **[Climate-risk screening of Lagos energy supply](https://github.com/GeoAlbertX/lagos-energy-climate-risk)**: a geospatial prototype for procurement decisions. I scored 509 fuel stations, depots, substations and power plants on five climate hazards and modelled delivery routes: 20 of 22 depots score C or worse on an A–E scale, and closing 9 % of low-lying main roads cuts 22 % of fuel stations off from every depot. The results become supplier pre-qualification and contract recommendations. DOI: [10.5281/zenodo.24686938](https://doi.org/10.5281/zenodo.24686938)
 - **[Rainfall, urban growth and flood risk in Lagos](https://github.com/GeoAlbertX/climate-flood-research)**: 44 years of daily rainfall (1981–2024) from three datasets. No trend holds across all three, so rain alone can't explain worsening floods. The land has changed, though: in the Lekki–Ajah corridor, built-up land rose from 16 % to 26 % (2005–2024) and the share of rain running off rose by about a third. DOI: [10.5281/zenodo.24658035](https://doi.org/10.5281/zenodo.24658035)
 - **[Flood exposure screening, Sangotedo–Ogombo](https://github.com/GeoAlbertX/sangotedo-flood-exposure)**: Sentinel-1 radar flood frequency after seven heavy-rain events and a Random Forest flood-susceptibility model with spatial cross-validation (accuracy 0.85, kappa 0.44). About 1,900 buildings, 4,000 people and 20 km of road lie in medium or high susceptibility, mainly along the Omu Creek valley. DOI: [10.5281/zenodo.24678674](https://doi.org/10.5281/zenodo.24678674)
@@ -41,8 +53,9 @@ I'm a geographer and urban planner in Lagos. I use satellite imagery, climate da
 
 **Capabilities & Stack:**
 
-- **Remote sensing:** Google Earth Engine · Landsat 8/9 · Sentinel-2 · Sentinel-1 SAR flood mapping · Flood susceptibility modelling · NDVI / MNDWI / NDBI · Random Forest classification · Accuracy assessment
+- **Remote sensing:** Google Earth Engine · Copernicus Data Space (openEO) · Landsat 8/9 · Sentinel-2 · Sentinel-1 SAR flood mapping · Flood susceptibility modelling · NDVI / MNDWI / NDBI · Random Forest classification · CNN (deep learning) on satellite image patches · Accuracy assessment
 - **GIS & mapping:** QGIS · ArcGIS Online · ArcGIS StoryMaps · OpenStreetMap · GHSL · JRC Global Surface Water
 - **Climate & hydrology:** CHIRPS · ERA5 · NASA POWER · ETCCDI indices · Mann-Kendall / Sen's slope · Gumbel extreme values · SCS Curve Number runoff
-- **Programming:** Python (pandas, NumPy, SciPy, scikit-learn, GeoPandas, rasterio, Matplotlib) · SciPy network routing · PuLP · Git
+- **Open data & reproducibility:** Cloud-Optimized GeoTIFF · STAC (PySTAC) · Zenodo DOIs · GitHub Actions automated tests · Google Colab
+- **Programming:** Python (pandas, NumPy, SciPy, scikit-learn, PyTorch, GeoPandas, rasterio, Matplotlib) · SciPy network routing · PuLP · Git
 - **Field & planning:** Site surveys · EIA / EIS · Soil sampling · Gully erosion fieldwork (Eroflod, 2015) · Flood vulnerability assessment · Project management · Procurement and supplier risk
